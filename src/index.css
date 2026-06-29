@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+/* Readability Light Mode Theme Overrides */
+.theme-readability {
+  background-color: #f8fafc !important; /* Soft blue-slate background for ultimate ocular comfort */
+  color: #0f172a !important; /* Dark slate text */
+}
+
+/* Override all dark background blocks to clean white/light gray cards */
+.theme-readability .bg-slate-950,
+.theme-readability .bg-slate-950\/40,
+.theme-readability .bg-slate-950\/50,
+.theme-readability .bg-slate-950\/60,
+.theme-readability .bg-slate-950\/80,
+.theme-readability .bg-slate-950\/90,
+.theme-readability .from-slate-950,
+.theme-readability .to-slate-950,
+.theme-readability .bg-radial {
+  background-color: #ffffff !important;
+  background-image: none !important;
+}
+
+/* Light Mode Card Overrides */
+.theme-readability .bg-slate-900,
+.theme-readability .bg-slate-900\/10,
+.theme-readability .bg-slate-900\/30,
+.theme-readability .bg-slate-900\/40,
+.theme-readability .bg-slate-900\/50,
+.theme-readability .bg-slate-900\/60,
+.theme-readability .bg-slate-900\/80,
+.theme-readability .bg-slate-900\/90 {
+  background-color: #f1f5f9 !important;
+}
+
+/* Sticky Header Custom style */
+.theme-readability #app-header {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  border-bottom-color: #e2e8f0 !important;
+}
+
+/* Text overrides for absolute high contrast */
+.theme-readability .text-white,
+.theme-readability .text-slate-100,
+.theme-readability .text-slate-200 {
+  color: #0f172a !important;
+}
+
+.theme-readability .text-slate-300,
+.theme-readability .text-slate-400 {
+  color: #334155 !important;
+}
+
+.theme-readability .text-slate-500 {
+  color: #475569 !important;
+}
+
+/* Emerald green details enhancement */
+.theme-readability .text-emerald-400,
+.theme-readability .text-emerald-300 {
+  color: #047857 !important; /* Rich green for deep readability on light bg */
+}
+
+.theme-readability .bg-emerald-950 {
+  background-color: #d1fae5 !important;
+  color: #065f46 !important;
+}
+
+.theme-readability .bg-emerald-950\/10,
+.theme-readability .bg-emerald-500\/10 {
+  background-color: rgba(5, 150, 105, 0.12) !important;
+  color: #047857 !important;
+}
+
+.theme-readability .border-emerald-900\/40,
+.theme-readability .border-emerald-500\/20,
+.theme-readability .border-emerald-500\/30 {
+  border-color: #a7f3d0 !important;
+}
+
+/* Amber/Orange metrics details */
+.theme-readability .text-amber-400,
+.theme-readability .text-amber-500 {
+  color: #b45309 !important;
+}
+
+.theme-readability .bg-amber-950,
+.theme-readability .bg-amber-950\/30 {
+  background-color: #fef3c7 !important;
+  color: #92400e !important;
+}
+
+/* Rose highlights */
+.theme-readability .text-rose-400 {
+  color: #be123c !important;
+}
+
+.theme-readability .bg-red-950\/20 {
+  background-color: #fee2e2 !important;
+}
+
+/* Blue Highlights */
+.theme-readability .text-blue-400,
+.theme-readability .text-blue-500 {
+  color: #1d4ed8 !important;
+}
+
+/* Borders overrides */
+.theme-readability .border-slate-900,
+.theme-readability .border-slate-900\/40,
+.theme-readability .border-slate-900\/60,
+.theme-readability .border-slate-900\/80,
+.theme-readability .border-slate-800,
+.theme-readability .border-slate-700 {
+  border-color: #cbd5e1 !important;
+}
+
+/* Navigation active button styles */
+.theme-readability .bg-emerald-950.border-emerald-500\/20 {
+  background-color: #d1fae5 !important;
+  border-color: #34d399 !important;
+  color: #065f46 !important;
+}
+
+.theme-readability .hover\:bg-slate-900:hover,
+.theme-readability .hover\:bg-slate-800\/80:hover {
+  background-color: #e2e8f0 !important;
+}
+
+/* Forms, input text and textareas styling */
+.theme-readability textarea,
+.theme-readability input[type="text"],
+.theme-readability select {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+
+.theme-readability select {
+  border-color: #cbd5e1 !important;
+}
+
+/* Flashcard and special quiz question blocks */
+.theme-readability #flashcard-container,
+.theme-readability .rounded-xl,
+.theme-readability .rounded-lg {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03) !important;
+}
+
+/* Tooltips */
+.theme-readability .group-hover\/cell\:block {
+  background-color: #0f172a !important;
+  color: #ffffff !important;
+}
+
+/* StudyGuide active tab text high contrast */
+.theme-readability .text-slate-300.font-sans.text-xs {
+  color: #334155 !important;
+}
+
+.theme-readability .text-slate-200.text-xs {
+  color: #1e293b !important;
+}
+
+/* StudyGuide progression card */
+.theme-readability #card-overview {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+}

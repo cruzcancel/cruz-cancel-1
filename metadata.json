@@ -1,0 +1,6 @@
+{
+  "name": "Digital Brain Study Guide & Quiz",
+  "description": "An interactive study guide, flashcards, and comprehensive testing system for 'The Two Billion Dollar Digital Brain'.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
